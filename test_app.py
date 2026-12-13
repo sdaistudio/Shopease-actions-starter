@@ -30,13 +30,3 @@ def test_visit_counter_with_redis(client):
     assert second == first + 1
 
 
-[ requirements.txt ]
-flask==3.0.3
-redis==5.0.8
-
-
-
-
-Requirements-dev.txt
--r requirements.txt
-      pytest==8.3.3
